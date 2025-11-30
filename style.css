@@ -245,7 +245,7 @@ nav {
 
 .servicesDiv {
     height: 100%;
-    background-color: rgb(255, 255, 255);
+    background-color: #d97706;
     position: relative;
     height: 110px;
     box-shadow: 1px 1px 1px grey;
@@ -259,17 +259,20 @@ nav {
     height: 100%;
     font-size: 17px;
 }
+.servicesDiv a {
+    color: #fff !important;
+}
 
 a {
     text-decoration: none;
-    color: black;
+    /* color: black; */
     font-size: 20px;
 }
 
 .marquee-container {
     width: 100%;
     overflow: hidden;
-    background: #e4a21c; /* Narıncı fond */
+    background: #d97706; /* Narıncı fond */
     padding: 20px 0;
 }
 
@@ -283,7 +286,7 @@ a {
 .marquee span {
     font-size: 30px;
     font-weight: 600;
-    color: #1e293b;
+    color: #fff;
 }
 
 @keyframes scroll {
@@ -364,12 +367,12 @@ a {
 }
 
 .all-services .btn-view {
-    background: #ffce00;
+    background: #d97706;
     display: inline-block;
     margin-top: 15px;
     padding: 12px 20px;
     border-radius: 8px;
-    color: #000;
+    color: #fff;
     text-decoration: none;
     font-weight: 600;
 }
